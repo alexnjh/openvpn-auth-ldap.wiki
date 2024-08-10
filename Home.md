@@ -1,4 +1,5 @@
-`<LDAP>
+`
+<LDAP>
 	# LDAP server URL
 	URL		ldap://ldap1.example.org
 
@@ -67,4 +68,5 @@
 		# Add group members to a PF table (disabled)
 		#PFTable	ips_vpn_eng
 	</Group>
-</Authorization>`
+</Authorization>
+`
